@@ -3,12 +3,12 @@
     "product": "TVOptimizer",
     "schema": 1,
     "channel": "stable",
-    "version": "0.9.10",
-    "url": "https://github.com/Tonbillion/TV-Optimizer/releases/download/v0.9.10/TVOptimizer-Setup.exe",
-    "size": 51037196,
-    "sha256": "37c33efa292570ba7aec3333a1d20525b10ee79577a64472459fe7c136b3288a",
-    "notes": "Укажите реальные изменения выпуска перед подписанием манифеста.\n",
-    "expires": "2027-12-04T06:19:17.505005+00:00"
+    "version": "0.9.11",
+    "url": "https://github.com/Tonbillion/TV-Optimizer/releases/download/v0.9.11/TVOptimizer-Setup.exe",
+    "size": 51047105,
+    "sha256": "24ef018e8988c80173e68f4e371c6b8556c7af5072857a20ca0b3435beaacf76",
+    "notes": "TV Optimizer v0.9.11\n• Подписанный онлайн-каталог App Center: обновление описаний и официальных источников существующих приложений.\n• Индикатор загрузки обновлений и дата последней проверки.\n• Окно уведомления о новой версии и ссылка на историю релизов.\n",
+    "expires": "2027-12-04T06:33:58.863402+00:00"
   },
-  "signature": "B4gxdW5+TfU5txSnTuUkHuB3L/F5QU4YRhGc0I/VmUHw0WeDJTx9dV2CR9meEWo1NOP5ukm/96UbWUitC5eoDA=="
+  "signature": "j0iv7Ixk5qGzEM6H45X/3bKiN32ttZBqIzO5rzEFb72SbCdKb71QhIXRGU4AQc3iVq+VbyMoA+nXf0WMD5upCg=="
 }
