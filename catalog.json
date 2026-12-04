@@ -1,0 +1,42 @@
+{
+  "manifest": {
+    "product": "TVOptimizer-AppCenter",
+    "schema": 1,
+    "revision": 2,
+    "apps": {
+      "happ": {
+        "name": "Happ",
+        "desc": "VPN и прокси-клиент для Android TV. Требуется собственная конфигурация сервера.",
+        "repo": "Happ-proxy/happ-android"
+      },
+      "rustore": {
+        "name": "RuStore TV",
+        "desc": "Магазин приложений для ТВ. Android 8 и выше.",
+        "url": "https://static.rustore.ru/release/RuStoreTV.apk",
+        "source": "https://www.rustore.ru/tv"
+      },
+      "youtube": {
+        "name": "YouTube",
+        "desc": "Официальный клиент Google. Установка через Google Play; прямого APK нет.",
+        "source": "https://play.google.com/store/apps/details?id=com.google.android.youtube.tv"
+      },
+      "smarttube": {
+        "name": "SmartTube",
+        "desc": "Сторонний видеоклиент, не приложение Google. Только стабильные сборки.",
+        "repo": "yuliskov/SmartTube"
+      },
+      "files": {
+        "name": "Material Files",
+        "desc": "Файловый менеджер; удобство управления пультом зависит от версии.",
+        "repo": "zhanghai/MaterialFiles"
+      },
+      "ltv": {
+        "name": "LTV Launcher",
+        "desc": "Альтернативный главный экран. Не назначается автоматически.",
+        "repo": "leanbitlab-org/LtvLauncher"
+      }
+    },
+    "expires": "2027-12-04T06:51:37.281677+00:00"
+  },
+  "signature": "T/UEp+ppUns7urevgkmhLNGg1J6SD+4m2PFpQSwKAh8lFNBzbmc71U3gW34Cjr5VXBnzXWH9Ml0ccNoYTd6HCw=="
+}
